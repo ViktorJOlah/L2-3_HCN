@@ -1,0 +1,8 @@
+# compiled NEURON mechanisms
+x86_64/
+arm64/
+aarch64/
+*.dll
+modfiles/*.c
+modfiles/*.o
+__pycache__/
